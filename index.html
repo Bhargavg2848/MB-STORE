@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kakinada Fresh Bites</title>
+    <!-- Tailwind CSS CDN for a clean, mobile-first design -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6; /* Light gray background */
+        }
+    </style>
+</head>
+<body class="antialiased text-gray-800">
+
+    <!-- Header & Hero Section -->
+    <header class="bg-gradient-to-r from-green-500 to-green-600 text-white py-16 px-6 sm:px-12 rounded-b-3xl">
+        <div class="container mx-auto text-center">
+            <h1 class="text-4xl sm:text-5xl font-extrabold mb-4 drop-shadow-lg">Kakinada Fresh Bites</h1>
+            <p class="text-lg sm:text-xl font-light mb-8">Delivering fresh fruit boxes & delicious lunch meals right to your doorstep in Kakinada.</p>
+            <a href="#menu" class="bg-white text-green-600 font-bold py-3 px-8 rounded-full shadow-lg hover:bg-green-100 transition duration-300 transform hover:scale-105">
+                Explore Our Menu
+            </a>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 py-12">
+
+        <!-- How It Works Section -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-center mb-6">How It Works</h2>
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-8 text-center">
+                <div class="flex flex-col items-center p-6 bg-white rounded-xl shadow-md transform transition duration-300 hover:scale-105">
+                    <div class="w-12 h-12 bg-green-500 text-white rounded-full flex items-center justify-center text-xl font-bold mb-4 shadow-inner">1</div>
+                    <h3 class="text-xl font-semibold mb-2">Choose Your Box</h3>
+                    <p class="text-gray-600">Browse our menu and select your favorite fruit or lunch box.</p>
+                </div>
+                <div class="flex flex-col items-center p-6 bg-white rounded-xl shadow-md transform transition duration-300 hover:scale-105">
+                    <div class="w-12 h-12 bg-green-500 text-white rounded-full flex items-center justify-center text-xl font-bold mb-4 shadow-inner">2</div>
+                    <h3 class="text-xl font-semibold mb-2">Pay & Order</h3>
+                    <p class="text-gray-600">Make a quick payment via UPI and send us the details on WhatsApp.</p>
+                </div>
+                <div class="flex flex-col items-center p-6 bg-white rounded-xl shadow-md transform transition duration-300 hover:scale-105">
+                    <div class="w-12 h-12 bg-green-500 text-white rounded-full flex items-center justify-center text-xl font-bold mb-4 shadow-inner">3</div>
+                    <h3 class="text-xl font-semibold mb-2">Enjoy Freshness</h3>
+                    <p class="text-gray-600">Your delicious box will be delivered to you in no time!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Payment Section -->
+        <section class="bg-green-100 p-8 rounded-2xl shadow-inner mb-16 text-center">
+            <h2 class="text-2xl font-bold text-green-800 mb-4">Payment Information (FREE & EASY)</h2>
+            <p class="text-green-700 mb-6">Use this UPI ID or QR code to make your payment before ordering. A screenshot is required on WhatsApp.</p>
+            <div class="flex flex-col sm:flex-row items-center justify-center space-y-6 sm:space-y-0 sm:space-x-12">
+                <!-- UPI ID -->
+                <div class="flex flex-col items-center">
+                    <span class="text-lg font-medium text-green-900 mb-2">Your UPI ID:</span>
+                    <span class="text-xl sm:text-2xl font-bold text-green-600" id="upi-id">YOUR_UPI_ID@okicici</span>
+                    <button id="copy-upi" class="mt-2 text-sm text-green-500 hover:text-green-700 transition duration-200">
+                        Copy UPI ID
+                    </button>
+                </div>
+                <!-- UPI QR Code -->
+                <div class="flex flex-col items-center">
+                    <span class="text-lg font-medium text-green-900 mb-2">Scan & Pay:</span>
+                    <!-- Use a placeholder QR code image. Please replace with your actual QR code. -->
+                    <img src="https://placehold.co/200x200/4ade80/065f46?text=Your+QR" alt="UPI QR Code" class="w-48 h-48 border-4 border-green-500 rounded-lg shadow-md">
+                </div>
+            </div>
+            <div id="copy-message" class="mt-4 text-sm text-green-500 opacity-0 transition-opacity duration-300">UPI ID copied!</div>
+        </section>
+
+        <!-- Menu Section -->
+        <section id="menu" class="mb-16">
+            <h2 class="text-3xl font-bold text-center mb-8">Our Fresh & Delicious Menu</h2>
+
+            <!-- Lunch Boxes -->
+            <div class="mb-12">
+                <h3 class="text-2xl font-bold text-center mb-6 text-green-700">🍛 Lunch Boxes</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Lunch Box 1 -->
+                    <div class="bg-white rounded-2xl shadow-lg overflow-hidden p-6 flex flex-col items-center text-center">
+                        <img src="https://placehold.co/250x150/fde047/a16207?text=Lunch+Box+A" alt="Lunch Box A" class="w-full h-auto object-cover rounded-xl mb-4">
+                        <h4 class="text-xl font-bold mb-2">Classic Thali</h4>
+                        <p class="text-gray-600 mb-4 flex-grow">A perfect blend of rice, dal, sabzi, roti, and a side of salad.</p>
+                        <div class="flex items-center justify-between w-full mb-4">
+                            <span class="text-2xl font-bold text-green-600">₹99</span>
+                            <button class="order-btn bg-green-500 text-white font-semibold py-2 px-6 rounded-full shadow-md hover:bg-green-600 transition duration-300" data-product="Classic Thali (₹99)">Order Now</button>
+                        </div>
+                    </div>
+                    <!-- Lunch Box 2 -->
+                    <div class="bg-white rounded-2xl shadow-lg overflow-hidden p-6 flex flex-col items-center text-center">
+                        <img src="https://placehold.co/250x150/fde047/a16207?text=Lunch+Box+B" alt="Lunch Box B" class="w-full h-auto object-cover rounded-xl mb-4">
+                        <h4 class="text-xl font-bold mb-2">Veg Biryani Combo</h4>
+                        <p class="text-gray-600 mb-4 flex-grow">Fragrant Veg Biryani served with raita and a sweet dish.</p>
+                        <div class="flex items-center justify-between w-full mb-4">
+                            <span class="text-2xl font-bold text-green-600">₹129</span>
+                            <button class="order-btn bg-green-500 text-white font-semibold py-2 px-6 rounded-full shadow-md hover:bg-green-600 transition duration-300" data-product="Veg Biryani Combo (₹129)">Order Now</button>
+                        </div>
+                    </div>
+                    <!-- Lunch Box 3 -->
+                    <div class="bg-white rounded-2xl shadow-lg overflow-hidden p-6 flex flex-col items-center text-center">
+                        <img src="https://placehold.co/250x150/fde047/a16207?text=Lunch+Box+C" alt="Lunch Box C" class="w-full h-auto object-cover rounded-xl mb-4">
+                        <h4 class="text-xl font-bold mb-2">Healthy Meal Box</h4>
+                        <p class="text-gray-600 mb-4 flex-grow">A light and healthy option with brown rice, steamed veggies, and grilled paneer.</p>
+                        <div class="flex items-center justify-between w-full mb-4">
+                            <span class="text-2xl font-bold text-green-600">₹149</span>
+                            <button class="order-btn bg-green-500 text-white font-semibold py-2 px-6 rounded-full shadow-md hover:bg-green-600 transition duration-300" data-product="Healthy Meal Box (₹149)">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fruit Boxes -->
+            <div>
+                <h3 class="text-2xl font-bold text-center mb-6 text-green-700">🍓 Fruit Boxes</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Fruit Box 1 -->
+                    <div class="bg-white rounded-2xl shadow-lg overflow-hidden p-6 flex flex-col items-center text-center">
+                        <img src="https://placehold.co/250x150/bef264/365314?text=Fruit+Box+A" alt="Fruit Box A" class="w-full h-auto object-cover rounded-xl mb-4">
+                        <h4 class="text-xl font-bold mb-2">Tropical Mix</h4>
+                        <p class="text-gray-600 mb-4 flex-grow">A refreshing mix of mango, pineapple, and papaya, perfect for a hot day.</p>
+                        <div class="flex items-center justify-between w-full mb-4">
+                            <span class="text-2xl font-bold text-green-600">₹199</span>
+                            <button class="order-btn bg-green-500 text-white font-semibold py-2 px-6 rounded-full shadow-md hover:bg-green-600 transition duration-300" data-product="Tropical Mix (₹199)">Order Now</button>
+                        </div>
+                    </div>
+                    <!-- Fruit Box 2 -->
+                    <div class="bg-white rounded-2xl shadow-lg overflow-hidden p-6 flex flex-col items-center text-center">
+                        <img src="https://placehold.co/250x150/bef264/365314?text=Fruit+Box+B" alt="Fruit Box B" class="w-full h-auto object-cover rounded-xl mb-4">
+                        <h4 class="text-xl font-bold mb-2">Classic Fruit Salad</h4>
+                        <p class="text-gray-600 mb-4 flex-grow">A delightful bowl of apple, banana, grapes, and orange slices.</p>
+                        <div class="flex items-center justify-between w-full mb-4">
+                            <span class="text-2xl font-bold text-green-600">₹149</span>
+                            <button class="order-btn bg-green-500 text-white font-semibold py-2 px-6 rounded-full shadow-md hover:bg-green-600 transition duration-300" data-product="Classic Fruit Salad (₹149)">Order Now</button>
+                        </div>
+                    </div>
+                    <!-- Fruit Box 3 -->
+                    <div class="bg-white rounded-2xl shadow-lg overflow-hidden p-6 flex flex-col items-center text-center">
+                        <img src="https://placehold.co/250x150/bef264/365314?text=Fruit+Box+C" alt="Fruit Box C" class="w-full h-auto object-cover rounded-xl mb-4">
+                        <h4 class="text-xl font-bold mb-2">The Berry Box</h4>
+                        <p class="text-gray-600 mb-4 flex-grow">A special box with fresh strawberries and seasonal berries.</p>
+                        <div class="flex items-center justify-between w-full mb-4">
+                            <span class="text-2xl font-bold text-green-600">₹249</span>
+                            <button class="order-btn bg-green-500 text-white font-semibold py-2 px-6 rounded-full shadow-md hover:bg-green-600 transition duration-300" data-product="The Berry Box (₹249)">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action Footer -->
+        <section class="bg-gradient-to-r from-green-500 to-green-600 text-white p-12 rounded-3xl text-center shadow-lg">
+            <h2 class="text-3xl sm:text-4xl font-extrabold mb-4 drop-shadow-md">Ready to Taste the Freshness?</h2>
+            <p class="text-lg sm:text-xl font-light mb-6">Order your fruit or lunch box today and get it delivered in Kakinada!</p>
+            <a href="#menu" class="bg-white text-green-600 font-bold py-3 px-8 rounded-full shadow-lg hover:bg-green-100 transition duration-300 transform hover:scale-105">
+                Place Your Order
+            </a>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8 mt-12 text-center">
+        <div class="container mx-auto">
+            <p>&copy; 2025 Kakinada Fresh Bites. All rights reserved.</p>
+            <p class="text-sm mt-2">Made with <span class="text-red-500">&hearts;</span> in Kakinada.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for button functionality -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const orderButtons = document.querySelectorAll('.order-btn');
+            const whatsappNumber = "91YOUR_WHATSAPP_NUMBER"; // Replace with your WhatsApp number
+
+            // Get the WhatsApp number from the placeholder and log it for debugging
+            // console.log("WhatsApp Number:", whatsappNumber);
+
+            orderButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    const productName = button.getAttribute('data-product');
+                    const message = `Hello! I would like to place an order for the *${productName}*.%0A%0A*My details:*%0A- Name: %0A- Address: %0A- Landmark: %0A%0A*Please find the payment screenshot attached.*`;
+                    const whatsappLink = `https://wa.me/${whatsappNumber}?text=${message}`;
+                    
+                    window.location.href = whatsappLink;
+                });
+            });
+
+            // Handle UPI ID copy functionality
+            const copyButton = document.getElementById('copy-upi');
+            const upiIdSpan = document.getElementById('upi-id');
+            const copyMessage = document.getElementById('copy-message');
+
+            if (copyButton && upiIdSpan) {
+                copyButton.addEventListener('click', () => {
+                    const upiId = upiIdSpan.textContent;
+                    const el = document.createElement('textarea');
+                    el.value = upiId;
+                    document.body.appendChild(el);
+                    el.select();
+                    document.execCommand('copy');
+                    document.body.removeChild(el);
+
+                    // Show confirmation message
+                    copyMessage.classList.remove('opacity-0');
+                    copyMessage.classList.add('opacity-100');
+                    setTimeout(() => {
+                        copyMessage.classList.remove('opacity-100');
+                        copyMessage.classList.add('opacity-0');
+                    }, 2000);
+                });
+            }
+        });
+    </script>
+</body>
+</html>
